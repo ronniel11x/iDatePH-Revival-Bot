@@ -13,7 +13,7 @@ module.exports = {
         BOT_ADMIN_HOST: "127.0.0.1",
         BOT_ADMIN_PORT: "8081",
         BOT_ADMIN_BASE_PATH: "/admin/bot",
-        BOT_ADMIN_TOKEN: "mRm0f_K2CrKEEG_jV8VkdCAIKfMhxVv9kILNX3PQ8sE",
+        BOT_ADMIN_TOKEN: "",
         PYTHONUNBUFFERED: "1"
       }
     }
