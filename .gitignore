@@ -1,0 +1,67 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Bot data files
+levels.json
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cookies & auth
+yt_cookies.txt
+
+# Temporary files
+*.tmp
+*.temp
+=*
+confession_logs/
+gmtickets/
+support_tickets/
+tempvoicebot/
+backup/
+meme_photos/
+last_seen.json
+moderation_logs.json
+confession_counter.json
+confession_warnings.json
+*.bak
+*.log
+bot.log
